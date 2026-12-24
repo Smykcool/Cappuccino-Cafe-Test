@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <cafe>
 	<achievement>
-		<text id="Basic_Achievement_Boughtdeco" name="Koupené dekorace" />
+		<text id="Basic_Achievement_Boughtdeco" name="Koupené dekorace 123" />
 		<text id="Basic_Achievement_Boughtingredients" name="Koupené suroviny" />
 		<text id="Basic_Achievement_Cookingcount" name="Usilovný fritovač" />
 		<text id="Basic_Achievement_Coopcount" name="Muffin multitask" />
